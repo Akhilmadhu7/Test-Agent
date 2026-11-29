@@ -1,0 +1,5 @@
+{
+  "root_cause_service": "payments",
+  "first_error_time": "2026-11-29T10:03:07Z",
+  "suspected_deploy_id": "d-42"
+}

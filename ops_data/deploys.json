@@ -1,0 +1,26 @@
+[
+  {
+    "id": "d-17",
+    "service": "orders",
+    "time": "2026-11-29T09:30:00Z",
+    "change": "bump logging library"
+  },
+  {
+    "id": "d-42",
+    "service": "payments",
+    "time": "2026-11-29T10:01:00Z",
+    "change": "refactor ChargeHandler input parsing"
+  },
+  {
+    "id": "d-45",
+    "service": "payments",
+    "time": "2026-11-29T10:02:00Z",
+    "change": "Updated webhook for handling payment rejections"
+  },
+  {
+    "id": "d-31",
+    "service": "api-gateway",
+    "time": "2026-11-29T09:20:00Z",
+    "change": "update rate-limit config"
+  }
+]

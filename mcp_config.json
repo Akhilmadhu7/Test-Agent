@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "fs": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/Users/akhilmadhu/AiProjects/incident-investigator/workspace"]
+    },
+    "ops": {
+      "command": "/Users/akhilmadhu/AiProjects/incident-investigator/env/bin/python3",
+      "args": ["/Users/akhilmadhu/AiProjects/incident-investigator/ops_mcp_server.py"]
+    }
+  }
+}

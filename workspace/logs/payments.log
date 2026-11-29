@@ -1,0 +1,134 @@
+{"timestamp": "2026-11-29T09:55:00Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T09:55:17Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T09:55:25Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T09:55:36Z", "service": "payments", "level": "INFO", "path": "/refund", "message": "request ok"}
+{"timestamp": "2026-11-29T09:55:54Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T09:56:12Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T09:56:24Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T09:56:41Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T09:56:47Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T09:57:01Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T09:57:15Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T09:57:23Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T09:57:39Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T09:57:45Z", "service": "payments", "level": "INFO", "path": "/refund", "message": "request ok"}
+{"timestamp": "2026-11-29T09:58:03Z", "service": "payments", "level": "INFO", "path": "/refund", "message": "request ok"}
+{"timestamp": "2026-11-29T09:58:22Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T09:58:32Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T09:58:39Z", "service": "payments", "level": "INFO", "path": "/refund", "message": "request ok"}
+{"timestamp": "2026-11-29T09:58:54Z", "service": "payments", "level": "INFO", "path": "/refund", "message": "request ok"}
+{"timestamp": "2026-11-29T09:59:01Z", "service": "payments", "level": "INFO", "path": "/refund", "message": "request ok"}
+{"timestamp": "2026-11-29T09:59:11Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T09:59:31Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T09:59:46Z", "service": "payments", "level": "INFO", "path": "/refund", "message": "request ok"}
+{"timestamp": "2026-11-29T10:00:06Z", "service": "payments", "level": "INFO", "path": "/refund", "message": "request ok"}
+{"timestamp": "2026-11-29T10:00:13Z", "service": "payments", "level": "INFO", "path": "/refund", "message": "request ok"}
+{"timestamp": "2026-11-29T10:00:33Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T10:00:39Z", "service": "payments", "level": "INFO", "path": "/refund", "message": "request ok"}
+{"timestamp": "2026-11-29T10:00:58Z", "service": "payments", "level": "INFO", "path": "/refund", "message": "request ok"}
+{"timestamp": "2026-11-29T10:01:14Z", "service": "payments", "level": "WARN", "path": "/refund", "message": "slow response"}
+{"timestamp": "2026-11-29T10:01:30Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T10:01:50Z", "service": "payments", "level": "INFO", "path": "/refund", "message": "request ok"}
+{"timestamp": "2026-11-29T10:01:59Z", "service": "payments", "level": "INFO", "path": "/refund", "message": "request ok"}
+{"timestamp": "2026-11-29T10:02:16Z", "service": "payments", "level": "INFO", "path": "/refund", "message": "request ok"}
+{"timestamp": "2026-11-29T10:02:23Z", "service": "payments", "level": "INFO", "path": "/refund", "message": "request ok"}
+{"timestamp": "2026-11-29T10:02:36Z", "service": "payments", "level": "INFO", "path": "/refund", "message": "request ok"}
+{"timestamp": "2026-11-29T10:02:49Z", "service": "payments", "level": "INFO", "path": "/refund", "message": "request ok"}
+{"timestamp": "2026-11-29T10:03:06Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T10:03:07Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:03:13Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T10:03:14Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:03:19Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:03:25Z", "service": "payments", "level": "WARN", "path": "/charge", "message": "slow response"}
+{"timestamp": "2026-11-29T10:03:27Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:03:32Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:03:37Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:03:38Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T10:03:41Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:03:46Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:03:52Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:03:56Z", "service": "payments", "level": "INFO", "path": "/refund", "message": "request ok"}
+{"timestamp": "2026-11-29T10:04:00Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:04:04Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:04:05Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T10:04:10Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:04:15Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:04:21Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:04:24Z", "service": "payments", "level": "INFO", "path": "/refund", "message": "request ok"}
+{"timestamp": "2026-11-29T10:04:27Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:04:35Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:04:40Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:04:41Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T10:04:44Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:04:53Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:05:00Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:05:01Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T10:05:07Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:05:12Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T10:05:14Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:05:23Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:05:31Z", "service": "payments", "level": "INFO", "path": "/refund", "message": "request ok"}
+{"timestamp": "2026-11-29T10:05:31Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:05:36Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:05:37Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T10:05:43Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:05:45Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T10:05:49Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:05:52Z", "service": "payments", "level": "INFO", "path": "/refund", "message": "request ok"}
+{"timestamp": "2026-11-29T10:05:55Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:05:59Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:06:01Z", "service": "payments", "level": "INFO", "path": "/refund", "message": "request ok"}
+{"timestamp": "2026-11-29T10:06:06Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:06:12Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:06:17Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T10:06:20Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:06:26Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:06:31Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:06:37Z", "service": "payments", "level": "INFO", "path": "/refund", "message": "request ok"}
+{"timestamp": "2026-11-29T10:06:40Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:06:48Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:06:56Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:06:57Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T10:07:05Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:07:06Z", "service": "payments", "level": "INFO", "path": "/refund", "message": "request ok"}
+{"timestamp": "2026-11-29T10:07:10Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:07:14Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:07:19Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T10:07:20Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:07:24Z", "service": "payments", "level": "INFO", "path": "/refund", "message": "request ok"}
+{"timestamp": "2026-11-29T10:07:25Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:07:32Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:07:33Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T10:07:39Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:07:47Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T10:07:48Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:07:55Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:08:00Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T10:08:02Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:08:08Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:08:12Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:08:16Z", "service": "payments", "level": "INFO", "path": "/refund", "message": "request ok"}
+{"timestamp": "2026-11-29T10:08:17Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:08:21Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:08:28Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T10:08:28Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:08:37Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:08:40Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T10:08:44Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:08:51Z", "service": "payments", "level": "INFO", "path": "/refund", "message": "request ok"}
+{"timestamp": "2026-11-29T10:08:52Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:08:56Z", "service": "payments", "level": "INFO", "path": "/refund", "message": "request ok"}
+{"timestamp": "2026-11-29T10:08:59Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:09:03Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:09:07Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:09:14Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:09:16Z", "service": "payments", "level": "INFO", "path": "/refund", "message": "request ok"}
+{"timestamp": "2026-11-29T10:09:22Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:09:29Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:09:35Z", "service": "payments", "level": "INFO", "path": "/refund", "message": "request ok"}
+{"timestamp": "2026-11-29T10:09:36Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:09:41Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:09:45Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:09:50Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
+{"timestamp": "2026-11-29T10:09:51Z", "service": "payments", "level": "INFO", "path": "/charge", "message": "request ok"}
+{"timestamp": "2026-11-29T10:09:55Z", "service": "payments", "level": "ERROR", "path": "/charge", "message": "NullPointerException in ChargeHandler"}
