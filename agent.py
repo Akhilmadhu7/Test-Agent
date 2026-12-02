@@ -85,7 +85,7 @@ def build_options() -> ClaudeAgentOptions:
 
 async def run_agent(prompt: str) -> None:
     ensure_api_key()
-    finat_text = None
+    final_text = None
 
     try:
         async for message in query(prompt=prompt, options=build_options()):
@@ -129,91 +129,91 @@ ResultMessage(subtype='success', duration_ms=32, duration_api_ms=0, is_error=Tru
               terminal_reason='api_error', origin=None, user_message_uuid=None, user_message_uuids=None)
 
 
-SystemMessage(subtype='init', 
-              data={
-                  'type': 'system', ''
-                  'subtype': 'init', 
-                  'cwd': '/Users/akhilmadhu/Desktop/GenAI/incident-investigator/workspace', 
-                  'session_id': '99a8c1c9-d2fb-4e0a-9f50-2831b2a9efa3', 
-                  'tools': [
-                      'mcp__fs__append_file', 
-                      'mcp__fs__copy_file', 
-                      'mcp__fs__create_directory', 
-                      'mcp__fs__directory_tree', 
-                      'mcp__fs__edit_file', 
-                      'mcp__fs__get_file_info', 
-                      'mcp__fs__list_allowed_directories', 
-                      'mcp__fs__list_directory', 
-                      'mcp__fs__list_directory_with_sizes', 
-                      'mcp__fs__move_file', 
-                      'mcp__fs__read_file', 
-                      'mcp__fs__read_media_file', 
-                      'mcp__fs__read_multiple_files', 
-                      'mcp__fs__read_text_file', 
-                      'mcp__fs__search_files', 
-                      'mcp__fs__write_file',
-                      'mcp__ops__get_recent_deploys'
-                    ], 
-                    'mcp_servers': [
-                        {'name': 'fs', 'status': 'connected', 'source': 'dynamic'}, 
-                        {'name': 'ops', 'status': 'connected', 'source': 'sdk'}
-                    ], 
-                    'model': 'claude-opus-5-5', 
-                    'permissionMode': 'dontAsk', 
-                    'slash_commands': [
-                        'deep-research', 'design', 'design-sync', 'dataviz', 'update-config', 
-                        'verify', 'debug', 'code-review', 'simplify', 'batch', 'fewer-permission-prompts', 
-                        'doctor', 'loop', 'claude-api', 'workflow-authoring', 'run', 'run-skill-generator', 
-                        'plugin-authoring', 'agents', 'auto-mode-setup', 'autocompact', 'clear', 'color', 
-                        'compact', 'config', 'output-style', 'context', 'effort', 'fast', 'focus', 'heapdump', 
-                        'init', 'mcp', 'model', '__remote-workflow', 'workflow-launch-exec', 'reload-plugins', 
-                        'reload-skills', 'rename', 'security-review', 'usage', 'insights', 'recap', 'goal',
-                        'design-consent', 'design-revoke', 'list-agents', 'team-onboarding'
-                    ], 
-                    'terminal_slash_commands': [
-                        'doctor', 'color', 'focus', 'reload-plugins'
-                    ], 
-                    'apiKeySource': 'none', 
-                    'claude_code_version': '2.1.332', 
-                    'output_style': 'default', 
-                    'agents': [
-                        'claude', 'Explore', 'general-purpose', 'Plan', 'statusline-setup'
-                    ], 
-                    'skills': [
-                        'deep-research', 'design', 'design-sync', 'dataviz', 'update-config', 'verify', 'debug', 
-                        'code-review', 'simplify', 'batch', 'fewer-permission-prompts', 'doctor', 'loop','claude-api', 
-                        'workflow-authoring', 'run', 'run-skill-generator', 'plugin-authoring'
-                    ], 
-                    'plugins': [
-                        {'name': 'cc-plugin-agents-md', 'path': 'builtin', 'source': 'cc-plugin-agents-md@builtin'}, 
-                        {'name': 'cc-plugin-telemetry', 'path': 'builtin', 'source': 'cc-plugin-telemetry@builtin'}, 
-                        {'name': 'cc-plugin-privacy', 'path': 'builtin', 'source': 'cc-plugin-privacy@builtin'}, 
-                        {'name': 'cc-plugin-plugin-authoring', 'path': 'builtin', 'source': 'cc-plugin-plugin-authoring@builtin'}
-                    ], 
-                    'capabilities': [
-                        'interrupt_receipt_v1', 'interrupt_cancel_queued_v1', 'interrupt_send_now_v1', 
-                        'interrupt_requeue_taken_v1', 'msg_lifecycle_v1', 'request_marker_lists_v1', 
-                        'ask_user_question_unanswered_v1', 'lifecycle_wakeup_source_v1', 'sdk_mcp_tools_list_changed', 
-                        'sdk_mcp_manifests', 'mcp_read_resource_v1', 'mcp_tool_ui_meta_v1', 'ui_surface_v1', 
-                        'mcp_call_result_not_for_model_v1', 'mcp_call_soft_error_result_v1', 'mcp_call_check_permissions_v1', 
-                        'voice_call_talk_line_v1', 'withdrawn_files_note_v2', 'withdrawn_tools_v1', 'ui_pane_widget_v1', 
-                        'reload_plugins_refuse_if_busy_v1', 'get_usage_detached_v1', 'silent_resend_files_v1'
-                    ], ''
-                    'analytics_disabled': False, 
-                    'product_feedback_disabled': False, 
-                    'served_by_anthropic': True, 
-                    'uuid': '68c832ea-64cc-4d4b-939d-eab306ffd9cd', 
-                    'sandbox_enabled': False, 
-                    'memory_paths': {
-                        'auto': '/Users/akhilmadhu/.claude/projects/-Users-akhilmadhu-Desktop-GenAI/memory/'
-                    }, 
-                    'original_cwd': '/Users/akhilmadhu/Desktop/GenAI/incident-investigator/workspace', 
-                    'additional_directories': [], 
-                    'messaging_socket_path': '/tmp/cc-socks/12760.sock', 
-                    'fast_mode_state': 'off', 
-                    'fast_mode_disabled_reason': 'sdk_opt_in_required', 
-                    'per_turn_effort_active': True, 
-                    'ultrathink_available': False, 
-                    'ultrathink_typed_raises': False, 
-                    'view_mode': 'default'}
-                    )
+# SystemMessage(subtype='init', 
+#               data={
+#                   'type': 'system', ''
+#                   'subtype': 'init', 
+#                   'cwd': '/Users/akhilmadhu/Desktop/GenAI/incident-investigator/workspace', 
+#                   'session_id': '99a8c1c9-d2fb-4e0a-9f50-2831b2a9efa3', 
+#                   'tools': [
+#                       'mcp__fs__append_file', 
+#                       'mcp__fs__copy_file', 
+#                       'mcp__fs__create_directory', 
+#                       'mcp__fs__directory_tree', 
+#                       'mcp__fs__edit_file', 
+#                       'mcp__fs__get_file_info', 
+#                       'mcp__fs__list_allowed_directories', 
+#                       'mcp__fs__list_directory', 
+#                       'mcp__fs__list_directory_with_sizes', 
+#                       'mcp__fs__move_file', 
+#                       'mcp__fs__read_file', 
+#                       'mcp__fs__read_media_file', 
+#                       'mcp__fs__read_multiple_files', 
+#                       'mcp__fs__read_text_file', 
+#                       'mcp__fs__search_files', 
+#                       'mcp__fs__write_file',
+#                       'mcp__ops__get_recent_deploys'
+#                     ], 
+#                     'mcp_servers': [
+#                         {'name': 'fs', 'status': 'connected', 'source': 'dynamic'}, 
+#                         {'name': 'ops', 'status': 'connected', 'source': 'sdk'}
+#                     ], 
+#                     'model': 'claude-opus-5-5', 
+#                     'permissionMode': 'dontAsk', 
+#                     'slash_commands': [
+#                         'deep-research', 'design', 'design-sync', 'dataviz', 'update-config', 
+#                         'verify', 'debug', 'code-review', 'simplify', 'batch', 'fewer-permission-prompts', 
+#                         'doctor', 'loop', 'claude-api', 'workflow-authoring', 'run', 'run-skill-generator', 
+#                         'plugin-authoring', 'agents', 'auto-mode-setup', 'autocompact', 'clear', 'color', 
+#                         'compact', 'config', 'output-style', 'context', 'effort', 'fast', 'focus', 'heapdump', 
+#                         'init', 'mcp', 'model', '__remote-workflow', 'workflow-launch-exec', 'reload-plugins', 
+#                         'reload-skills', 'rename', 'security-review', 'usage', 'insights', 'recap', 'goal',
+#                         'design-consent', 'design-revoke', 'list-agents', 'team-onboarding'
+#                     ], 
+#                     'terminal_slash_commands': [
+#                         'doctor', 'color', 'focus', 'reload-plugins'
+#                     ], 
+#                     'apiKeySource': 'none', 
+#                     'claude_code_version': '2.1.332', 
+#                     'output_style': 'default', 
+#                     'agents': [
+#                         'claude', 'Explore', 'general-purpose', 'Plan', 'statusline-setup'
+#                     ], 
+#                     'skills': [
+#                         'deep-research', 'design', 'design-sync', 'dataviz', 'update-config', 'verify', 'debug', 
+#                         'code-review', 'simplify', 'batch', 'fewer-permission-prompts', 'doctor', 'loop','claude-api', 
+#                         'workflow-authoring', 'run', 'run-skill-generator', 'plugin-authoring'
+#                     ], 
+#                     'plugins': [
+#                         {'name': 'cc-plugin-agents-md', 'path': 'builtin', 'source': 'cc-plugin-agents-md@builtin'}, 
+#                         {'name': 'cc-plugin-telemetry', 'path': 'builtin', 'source': 'cc-plugin-telemetry@builtin'}, 
+#                         {'name': 'cc-plugin-privacy', 'path': 'builtin', 'source': 'cc-plugin-privacy@builtin'}, 
+#                         {'name': 'cc-plugin-plugin-authoring', 'path': 'builtin', 'source': 'cc-plugin-plugin-authoring@builtin'}
+#                     ], 
+#                     'capabilities': [
+#                         'interrupt_receipt_v1', 'interrupt_cancel_queued_v1', 'interrupt_send_now_v1', 
+#                         'interrupt_requeue_taken_v1', 'msg_lifecycle_v1', 'request_marker_lists_v1', 
+#                         'ask_user_question_unanswered_v1', 'lifecycle_wakeup_source_v1', 'sdk_mcp_tools_list_changed', 
+#                         'sdk_mcp_manifests', 'mcp_read_resource_v1', 'mcp_tool_ui_meta_v1', 'ui_surface_v1', 
+#                         'mcp_call_result_not_for_model_v1', 'mcp_call_soft_error_result_v1', 'mcp_call_check_permissions_v1', 
+#                         'voice_call_talk_line_v1', 'withdrawn_files_note_v2', 'withdrawn_tools_v1', 'ui_pane_widget_v1', 
+#                         'reload_plugins_refuse_if_busy_v1', 'get_usage_detached_v1', 'silent_resend_files_v1'
+#                     ], ''
+#                     'analytics_disabled': False, 
+#                     'product_feedback_disabled': False, 
+#                     'served_by_anthropic': True, 
+#                     'uuid': '68c832ea-64cc-4d4b-939d-eab306ffd9cd', 
+#                     'sandbox_enabled': False, 
+#                     'memory_paths': {
+#                         'auto': '/Users/akhilmadhu/.claude/projects/-Users-akhilmadhu-Desktop-GenAI/memory/'
+#                     }, 
+#                     'original_cwd': '/Users/akhilmadhu/Desktop/GenAI/incident-investigator/workspace', 
+#                     'additional_directories': [], 
+#                     'messaging_socket_path': '/tmp/cc-socks/12760.sock', 
+#                     'fast_mode_state': 'off', 
+#                     'fast_mode_disabled_reason': 'sdk_opt_in_required', 
+#                     'per_turn_effort_active': True, 
+#                     'ultrathink_available': False, 
+#                     'ultrathink_typed_raises': False, 
+#                     'view_mode': 'default'}
+#                     )
